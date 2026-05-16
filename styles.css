@@ -1,0 +1,46 @@
+h1 {
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    color:darkblue;
+}
+
+h2, h3, h4 {
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    color:black;
+}
+
+html {
+    background-color:cornsilk;
+}
+
+p {
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    color: darkblue
+}
+
+.div2 {
+    width: 48rem;
+    padding: 10px;
+    text-align: justify;
+}
+
+.div1 {
+    padding-left: 10px;
+}
+
+li {
+    color:purple;
+}
+
+.container {
+    display:flex;
+}
+
+.emptybox {
+    width: 100px;
+    border-width: 1px;
+    border: solid;
+    border-color: brown;
+    padding-right: 5px;
+    margin: 5px;
+    text-align: center;
+}
